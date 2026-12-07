@@ -1,0 +1,18 @@
+{
+  "name": "Fireline",
+  "short_name": "Fireline",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10272c",
+  "theme_color": "#10272c",
+  "icons": [
+    {
+      "src": "photo-ddde894a.jpg",
+      "sizes": "1254x1254",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
